@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mason (nosam.i.am) 👋
 
-<!--
-**masontl/masontl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠 Operations Lead & Systems Integrator
+**18+ Years Experience | High-Reliability Manufacturing | Avionics & Electronics**
 
-Here are some ideas to get you started:
+I leverage Computer Science to build aviation-grade efficiency tools. My goal is to bridge the gap between complex hardware and software to solve real-world operational bottlenecks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🤝 Mentorship & Knowledge Sharing
+I believe that a Leader’s job isn't just to solve the problem, but to ensure the whole team knows how to solve it next time. I’m always looking to share technical SOPs and hardware tips with my peers—**because making their life easier, in turn, makes my life easier.**
+
+---
+
+## 🚀 Key Technical Projects
+* **Pico Nife:** A portable industrial serial tool that automated 90% of calibration tasks.
+* **Systems Integration:** Experience with eGPU retrofitting, power management (High-side switching), and IoT automation.
